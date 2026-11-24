@@ -1202,7 +1202,7 @@ footer a {
         height: 60px;
         place-items: center;
         border-radius: 50%;
-        background: var(--color-acento);
+        background: #25d366;
         color: var(--color-blanco);
         box-shadow: 0 7px 20px rgba(0, 0, 0, 0.24);
         text-decoration: none;
@@ -1217,7 +1217,7 @@ footer a {
 
     .boton-llamada-flotante:hover {
         transform: translateY(-2px);
-        background: var(--color-acento-hover);
+        background: #1ebe5d;
         box-shadow: 0 9px 24px rgba(0, 0, 0, 0.28);
     }
 
